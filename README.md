@@ -36,3 +36,9 @@ Especialista en **Confiabilidad Operacional** y **Energías Renovables** con má
 - **LinkedIn:** [linkedin.com/in/jogomezm](https://www.linkedin.com/in/jogomezm)
 - **Email:** [ingjaviergomez222@gmail.com](mailto:ingjaviergomez222@gmail.com)
 - **Portafolio:** [ingjaviergomezm.github.io](https://ingjaviergomezm.github.io/)
+
+---
+
+## ⚖️ Licencia
+
+© 2026 Ing. Javier Gómez M. — **Todos los derechos reservados.** Puedes visitar el sitio, compartirlo y citarlo con atribución al autor; está prohibido copiar su contenido, diseño o código, modificarlo o comercializarlo sin autorización escrita. Términos completos en **[LICENSE](https://github.com/ingjaviergomezm/ingjaviergomezm.github.io/blob/main/LICENSE)**.
